@@ -3908,7 +3908,7 @@
       },
       "Base": "000804:LunarTutorialArmor.esp",
       "Position": "1221.784, 1890.6917, -117.90274",
-      "Rotation": "0, -0, 0.38539928"
+      "Rotation": "0, 0, 0.38539928"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -3952,7 +3952,7 @@
       },
       "Base": "000804:LunarTutorialArmor.esp",
       "Position": "-3990.592, 2110.9805, 13.544506",
-      "Rotation": "0, -0, 2.3"
+      "Rotation": "0, 0, 2.3"
     },
     {
       "MutagenObjectType": "PlacedObject",
